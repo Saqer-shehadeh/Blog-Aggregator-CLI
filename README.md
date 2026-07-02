@@ -1,4 +1,4 @@
-# Blog Aggregator
+# Gator
 
 A command-line blog/RSS aggregator built with TypeScript, PostgreSQL, and Drizzle ORM.
 
@@ -343,7 +343,7 @@ The `url` field is unique to prevent duplicate posts.
 ## Project Structure
 
 ```txt
-Blog-Aggregator/
+Gator/
 ├── drizzle/
 ├── src/
 │   ├── lib/
